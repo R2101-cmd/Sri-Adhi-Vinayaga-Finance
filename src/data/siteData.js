@@ -13,7 +13,7 @@ import {
 
 export const business = {
   name: 'Sri Adhi Vinayaga Auto Consulting & Finance',
-  shortName: 'Sri Adhi Vinayaga',
+  shortName: 'Sri Adhi Vinayaga Auto Consulting',
   address: '183, Pappathikadu II Street, Municipal Colony Main Road, Erode, Tamil Nadu - 638004',
   phone: '+91 90428 21165',
   phoneHref: 'tel:+919042821165',
